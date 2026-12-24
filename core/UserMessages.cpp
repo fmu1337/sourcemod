@@ -653,6 +653,7 @@ void UserMessages::OnMessageEnd_Post()
 		pInfo = (*iter);
 		if (m_BlockEndPost && !pInfo->IsNew)
 		{
+			iter++;
 			continue;
 		}
 		pInfo->IsHooked = true;
@@ -680,6 +681,7 @@ void UserMessages::OnMessageEnd_Post()
 		pInfo = (*iter);
 		if (m_BlockEndPost && !pInfo->IsNew)
 		{
+			iter++;
 			continue;
 		}
 		pInfo->IsHooked = true;
